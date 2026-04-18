@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-50: #f0fdfa;
+  --color-brand-100: #ccfbf1;
+  --color-brand-500: #14b8a6;
+  --color-brand-600: #0d9488;
+  --color-brand-700: #0f766e;
+  --color-brand-800: #115e59;
+  --color-brand-900: #134e4a;
+  
+  --color-gold-400: #facc15;
+  --color-gold-500: #eab308;
+
+  /* Premium Shadows */
+  --shadow-premium: 0 20px 40px -15px rgba(13, 148, 136, 0.15), 0 10px 20px -10px rgba(0, 0, 0, 0.05);
+  --shadow-premium-hover: 0 30px 60px -15px rgba(13, 148, 136, 0.25), 0 15px 30px -10px rgba(0, 0, 0, 0.1);
+  --shadow-glass: 0 8px 32px 0 rgba(31, 38, 135, 0.07);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background-color: #ffffff;
+    color: #1e293b; /* slate-800 */
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-white/70 backdrop-blur-lg border border-white/40 shadow-glass;
+  }
+  .glass-dark {
+    @apply bg-slate-900/70 backdrop-blur-lg border border-slate-700/50 shadow-glass;
+  }
+  .text-glow {
+    text-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+  }
+  .box-glow {
+    box-shadow: 0 0 30px rgba(20, 184, 166, 0.3);
+  }
+}
